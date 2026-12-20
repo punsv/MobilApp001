@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 對應 context.getExternalFilesDir(null)：Android/data/<包名>/files -->
+    <external-files-path name="export" path="." />
+</paths>

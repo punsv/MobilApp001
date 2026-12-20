@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. Uses the platform Material theme so no extra
+         AppCompat/Material dependency is required for this simple Compose app. -->
+    <style name="Theme.HelloWorld" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
